@@ -81,6 +81,16 @@ Aquí encontrarás proyectos académicos y personales en los que pongo en práct
 
 ---
 
+## 📊 Mi actividad en GitHub
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/profile-3d-contrib/profile-green-animate.svg" alt="Contribuciones de Miguel290905 en 3D" width="100%" />
+
+</div>
+
+---
+
 ## 🎯 Objetivo profesional
 
 Busco una empresa donde realizar mis prácticas de DAM, aprender de profesionales del sector, colaborar en proyectos reales y seguir desarrollándome como programador a largo plazo.
