@@ -69,16 +69,6 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 
 <div align="center">
 
-<!-- GIF: quita los comentarios y pon aquí la URL directa de un GIF
-<img src="URL_DEL_GIF" alt="Videojuegos" width="250" />
--->
-
-<!--
-<img src="URL_DEL_GIF" alt="Servidores y mods" width="250" />
--->
-
-Administro mi propio servidor de ARK y disfruto configurándolo, probando mods y montando eventos. Es mi forma de practicar de forma divertida.
-
 ### 🖥️ Hardware
 
 <!--
