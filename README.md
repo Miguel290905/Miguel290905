@@ -59,7 +59,6 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-21416B?style=flat-square&logo=virtualbox&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-
 ---
 
 ## 📁 Mis proyectos
@@ -68,12 +67,6 @@ Aquí encontrarás proyectos académicos y personales en los que pongo en práct
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| [AnimalHub](https://github.com/TU-USUARIO/AnimalHub) | App Android con refugios, criadores, animales y usuarios | Java · Android · SQLite |
-| [iPeliculas](https://github.com/TU-USUARIO/iPeliculas) | App Android de cartelera de cine | Java · Android · SQLite |
-| [LePokedex](https://github.com/TU-USUARIO/LePokedex) | App Android tipo Pokédex con base de datos local | Java · Android · SQLite |
-| [TareasRoom](https://github.com/TU-USUARIO/TareasRoom) | Gestor de tareas Android | Java · Android · Room |
-| [My Contact](https://github.com/TU-USUARIO/MyContact) | Agenda de contactos Android | Java · Android |
-| [bbdd26271](https://github.com/TU-USUARIO/bbdd26271) | Aplicación de escritorio conectada a base de datos | JavaFX · Oracle · JDBC |
 
 > 🚧 Próximamente: más proyectos y mejoras en mis repositorios.
 
@@ -87,7 +80,7 @@ Busco una empresa donde realizar mis prácticas de DAM, aprender de profesionale
 
 ## 📫 Contacto
 
-- 🐙 GitHub: [TU-USUARIO](https://github.com/TU-USUARIO)
+- 🐙 GitHub: [Miguel290905](https://github.com/Miguel290905)
 - 📧 Email: tu-correo@ejemplo.com
 
 <div align="center">
