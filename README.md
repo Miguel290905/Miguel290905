@@ -65,6 +65,48 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 ---
 
 
+## 🎮 Hobbies
+
+<div align="center">
+
+### 🕹️ Videojuegos
+
+<!-- GIF: quita los comentarios y pon aquí la URL directa de un GIF
+<img src="URL_DEL_GIF" alt="Videojuegos" width="250" />
+-->
+
+Me flipa jugar a ARK: Survival Ascended y a Minecraft. Me gustan sobre todo los juegos de supervivencia y progresión.
+
+### 🛠️ Servidores y mods
+
+<!--
+<img src="URL_DEL_GIF" alt="Servidores y mods" width="250" />
+-->
+
+Administro mi propio servidor de ARK y disfruto configurándolo, probando mods y montando eventos. Es mi forma de practicar de forma divertida.
+
+### 🖥️ Hardware
+
+<!--
+<img src="URL_DEL_GIF" alt="Hardware" width="250" />
+-->
+
+Me encanta el mundo de los PC. Ahora mismo estoy planeando mejorar mi equipo reutilizando casi todo lo que ya tengo.
+
+### ☕ Café
+
+<!--
+<img src="URL_DEL_GIF" alt="Café" width="250" />
+-->
+
+Soy de los que se prepara el café en casa, con cafetera moka y molinillo. Mi día no arranca sin uno.
+
+👉 **[Ver mi página de hobbies](https://miguel290905.github.io/Hobbies/)**
+
+</div>
+
+---
+
 ## 📊 Mi actividad en GitHub
 
 <div align="center">
