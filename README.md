@@ -10,7 +10,7 @@ Buscando una oportunidad de prácticas para crecer como desarrollador y aportar 
 
 Aprendiendo, creando proyectos y construyendo mi futuro en el sector tecnológico.
 
-[![GitHub](https://img.shields.io/badge/GitHub-TU--USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel290905)
+[![GitHub](https://img.shields.io/badge/GitHub-Miguel290905-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel290905)
 
 </div>
 
