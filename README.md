@@ -2,13 +2,15 @@
 
 # 👋 ¡Hola! Soy Miguel Ángel González Ortega
 
+<img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/typing.svg" alt="Animación de texto" />
+
 💻 Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)
 
 Buscando una oportunidad de prácticas para crecer como desarrollador y aportar al equipo.
 
 Aprendiendo, creando proyectos y construyendo mi futuro en el sector tecnológico.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Miguel290905-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel290905)
+[![GitHub](https://img.shields.io/badge/GitHub-TU--USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel290905)
 
 </div>
 
@@ -59,6 +61,7 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-21416B?style=flat-square&logo=virtualbox&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
 ---
 
 ## 📁 Mis proyectos
@@ -67,6 +70,12 @@ Aquí encontrarás proyectos académicos y personales en los que pongo en práct
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
+| [AnimalHub](https://github.com/Miguel290905/AnimalHub) | App Android con refugios, criadores, animales y usuarios | Java · Android · SQLite |
+| [iPeliculas](https://github.com/Miguel290905/iPeliculas) | App Android de cartelera de cine | Java · Android · SQLite |
+| [LePokedex](https://github.com/Miguel290905/LePokedex) | App Android tipo Pokédex con base de datos local | Java · Android · SQLite |
+| [TareasRoom](https://github.com/Miguel290905/TareasRoom) | Gestor de tareas Android | Java · Android · Room |
+| [My Contact](https://github.com/Miguel290905/MyContact) | Agenda de contactos Android | Java · Android |
+| [bbdd26271](https://github.com/Miguel290905/bbdd26271) | Aplicación de escritorio conectada a base de datos | JavaFX · Oracle · JDBC |
 
 > 🚧 Próximamente: más proyectos y mejoras en mis repositorios.
 
@@ -81,7 +90,7 @@ Busco una empresa donde realizar mis prácticas de DAM, aprender de profesionale
 ## 📫 Contacto
 
 - 🐙 GitHub: [Miguel290905](https://github.com/Miguel290905)
-- 📧 Email: mgonort206@g.educaand.es
+- 📧 Email: tu-correo@ejemplo.com
 
 <div align="center">
 
