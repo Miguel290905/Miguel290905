@@ -69,15 +69,9 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 
 <div align="center">
 
-### 🕹️ Videojuegos
-
 <!-- GIF: quita los comentarios y pon aquí la URL directa de un GIF
 <img src="URL_DEL_GIF" alt="Videojuegos" width="250" />
 -->
-
-Me flipa jugar a ARK: Survival Ascended y a Minecraft. Me gustan sobre todo los juegos de supervivencia y progresión.
-
-### 🛠️ Servidores y mods
 
 <!--
 <img src="URL_DEL_GIF" alt="Servidores y mods" width="250" />
