@@ -88,7 +88,7 @@ Busco una empresa donde realizar mis prácticas de DAM, aprender de profesionale
 
 <div align="center">
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHpyZ3pzNzE3MmRxbHpwN2QyZHhyMG05enljOTc1N2Vha20xcXhodSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3lurIRCIRl8Hyl56TQ/giphy.gif" alt="Gato con traje de negocios" width="300" />
+<a href="https://giphy.com/"><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHpyZ3pzNzE3MmRxbHpwN2QyZHhyMG05enljOTc1N2Vha20xcXhodSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3lurIRCIRl8Hyl56TQ/giphy.gif" alt="Gato con traje de negocios" width="300" /></a>
 
 Gracias por visitar mi perfil 🙌
 
