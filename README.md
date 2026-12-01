@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy Miguel Ángel González Ortega
+# 👋 ¡Hola! Soy Miguel Ángel
 
 <img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/typing.svg" alt="Animación de texto" />
 
