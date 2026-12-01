@@ -64,22 +64,6 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 
 ---
 
-## 📁 Mis proyectos
-
-Aquí encontrarás proyectos académicos y personales en los que pongo en práctica mis conocimientos y sigo aprendiendo.
-
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| [AnimalHub](https://github.com/Miguel290905/AnimalHub) | App Android con refugios, criadores, animales y usuarios | Java · Android · SQLite |
-| [iPeliculas](https://github.com/Miguel290905/iPeliculas) | App Android de cartelera de cine | Java · Android · SQLite |
-| [LePokedex](https://github.com/Miguel290905/LePokedex) | App Android tipo Pokédex con base de datos local | Java · Android · SQLite |
-| [TareasRoom](https://github.com/Miguel290905/TareasRoom) | Gestor de tareas Android | Java · Android · Room |
-| [My Contact](https://github.com/Miguel290905/MyContact) | Agenda de contactos Android | Java · Android |
-| [bbdd26271](https://github.com/Miguel290905/bbdd26271) | Aplicación de escritorio conectada a base de datos | JavaFX · Oracle · JDBC |
-
-> 🚧 Próximamente: más proyectos y mejoras en mis repositorios.
-
----
 
 ## 📊 Mi actividad en GitHub
 
@@ -100,7 +84,7 @@ Busco una empresa donde realizar mis prácticas de DAM, aprender de profesionale
 ## 📫 Contacto
 
 - 🐙 GitHub: [Miguel290905](https://github.com/Miguel290905)
-- 📧 Email: tu-correo@ejemplo.com
+- 📧 Email: mgonort206@g.educaand.es
 
 <div align="center">
 
