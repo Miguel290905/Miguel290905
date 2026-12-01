@@ -10,7 +10,7 @@ Buscando una oportunidad de prácticas para crecer como desarrollador y aportar 
 
 Aprendiendo, creando proyectos y construyendo mi futuro en el sector tecnológico.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Miguel290905-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel290905)
+[![GitHub](https://img.shields.io/badge/GitHub-TU--USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel290905)
 
 </div>
 
@@ -87,6 +87,8 @@ Busco una empresa donde realizar mis prácticas de DAM, aprender de profesionale
 - 📧 Email: mgonort206@g.educaand.es
 
 <div align="center">
+
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHpyZ3pzNzE3MmRxbHpwN2QyZHhyMG05enljOTc1N2Vha20xcXhodSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3lurIRCIRl8Hyl56TQ/giphy.gif" alt="Gato con traje de negocios" width="300" />
 
 Gracias por visitar mi perfil 🙌
 
