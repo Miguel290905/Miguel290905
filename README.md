@@ -65,7 +65,7 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 ---
 
 
-## 🎮 Hobbies
+## ✨ Hobbies
 
 <div align="center">
 
@@ -84,6 +84,18 @@ Me encanta el mundo de los PC. Ahora mismo estoy planeando mejorar mi equipo reu
 -->
 
 Soy de los que se prepara el café en casa, con cafetera moka y molinillo. Mi día no arranca sin uno.
+
+### 🐧 Linux y servidores
+
+Me gusta trastear con Linux: instalar distribuciones en máquinas virtuales, levantar servicios con Docker y entender cómo funciona un servidor por dentro. Romper algo y arreglarlo es la mejor forma de aprender.
+
+### 🧠 Inteligencia artificial
+
+Me interesa cómo funciona la inteligencia artificial por dentro y cómo usarla para programar mejor: para aprender, revisar código y probar ideas más rápido, sin dejar de entender lo que hago.
+
+### 🐾 Animales
+
+Me gustan mucho los animales. Los gatos tienen un sitio especial, como el de la corbata que verás más abajo.
 
 👉 **[Ver mi página de hobbies](https://miguel290905.github.io/Hobbies/)**
 
