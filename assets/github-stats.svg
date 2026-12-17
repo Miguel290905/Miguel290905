@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d">
 <title id="t">Estadísticas de GitHub de Miguel Ángel González Ortega</title>
-<desc id="d">86 contribuciones desde 21 sept 2026. Racha actual: 2 días. Racha más larga: 2 días. 43 commits en repositorios públicos.</desc>
+<desc id="d">88 contribuciones desde 21 sept 2026. Racha actual: 2 días. Racha más larga: 2 días. 45 commits en repositorios públicos.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#1b1640"/><stop offset="0.45" stop-color="#0f1426"/><stop offset="1" stop-color="#0d2236"/>
@@ -44,7 +44,7 @@
 <g class="in" style="animation-delay:.05s">
   <rect class="card" x="40" y="96" width="300" height="190" rx="18"/>
   <text x="68" y="138" class="muted" font-size="15">Contribuciones totales</text>
-  <text x="68" y="220" class="big num" font-size="72">86</text>
+  <text x="68" y="220" class="big num" font-size="72">88</text>
   <text x="68" y="260" class="accent" font-size="13" font-weight="600">Desde el 21 sept 2026</text>
 </g>
 
@@ -71,7 +71,7 @@
 <g class="in" style="animation-delay:.3s">
   <rect class="card" x="40" y="306" width="1120" height="200" rx="18"/>
   <text x="68" y="345" class="h" font-size="18">Commits por hora</text>
-  <text x="1132" y="345" class="muted" font-size="13" text-anchor="end">43 commits · hora de Madrid</text>
+  <text x="1132" y="345" class="muted" font-size="13" text-anchor="end">45 commits · hora de Madrid</text>
   <rect x="445.3" y="346" width="124.8" height="126" rx="8" fill="#5eead4" fill-opacity="0.07"/>
        <text x="507.7" y="365" class="accent" font-size="12" text-anchor="middle" font-weight="600">Horas pico</text>
   <line x1="100" x2="1130" y1="472.0" y2="472.0" stroke="#ffffff" stroke-opacity="0.06"/>
@@ -91,7 +91,7 @@
 <rect class="bar" style="animation-delay:0.60s" x="538.1" y="426.0" width="25" height="46.0" rx="4" fill="url(#barHot)"/>
 <rect class="bar" style="animation-delay:0.63s" x="581.0" y="458.2" width="25" height="13.8" rx="4" fill="url(#bar)"/>
 <rect class="bar" style="animation-delay:0.66s" x="624.0" y="453.6" width="25" height="18.4" rx="4" fill="url(#bar)"/>
-<rect class="bar" style="animation-delay:0.69s" x="666.9" y="458.2" width="25" height="13.8" rx="4" fill="url(#bar)"/>
+<rect class="bar" style="animation-delay:0.69s" x="666.9" y="449.0" width="25" height="23.0" rx="4" fill="url(#bar)"/>
 
 
 
@@ -111,20 +111,20 @@
   
     <circle cx="73" cy="610" r="5" fill="#f1e05a"/>
     <text x="92" y="615" class="txt" font-size="14">JavaScript</text>
-    <text x="301" y="615" class="muted num" font-size="14" text-anchor="end">75%</text>
+    <text x="301" y="615" class="muted num" font-size="14" text-anchor="end">71%</text>
     <circle cx="73" cy="641" r="5" fill="#663399"/>
     <text x="92" y="646" class="txt" font-size="14">CSS</text>
-    <text x="301" y="646" class="muted num" font-size="14" text-anchor="end">14%</text>
+    <text x="301" y="646" class="muted num" font-size="14" text-anchor="end">16%</text>
     <circle cx="73" cy="672" r="5" fill="#e34c26"/>
     <text x="92" y="677" class="txt" font-size="14">HTML</text>
-    <text x="301" y="677" class="muted num" font-size="14" text-anchor="end">11%</text>
+    <text x="301" y="677" class="muted num" font-size="14" text-anchor="end">13%</text>
   <circle class="seg" style="animation-delay:0.60s" cx="450" cy="668" r="62" fill="none" stroke="#f1e05a" stroke-width="30"
-      stroke-dasharray="289.17 100.39" stroke-dashoffset="0.00" transform="rotate(-90 450 668)"/>
+      stroke-dasharray="273.59 115.97" stroke-dashoffset="0.00" transform="rotate(-90 450 668)"/>
 <circle class="seg" style="animation-delay:0.72s" cx="450" cy="668" r="62" fill="none" stroke="#663399" stroke-width="30"
-      stroke-dasharray="51.54 338.02" stroke-dashoffset="-292.17" transform="rotate(-90 450 668)"/>
+      stroke-dasharray="59.33 330.23" stroke-dashoffset="-276.59" transform="rotate(-90 450 668)"/>
 <circle class="seg" style="animation-delay:0.84s" cx="450" cy="668" r="62" fill="none" stroke="#e34c26" stroke-width="30"
-      stroke-dasharray="39.85 349.71" stroke-dashoffset="-346.71" transform="rotate(-90 450 668)"/>
-    <text x="450" y="672" class="big" font-size="28" text-anchor="middle">75%</text>
+      stroke-dasharray="47.64 341.92" stroke-dashoffset="-338.92" transform="rotate(-90 450 668)"/>
+    <text x="450" y="672" class="big" font-size="28" text-anchor="middle">71%</text>
     <text x="450" y="694" class="muted" font-size="13" text-anchor="middle">JavaScript</text>
 </g>
 
