@@ -69,7 +69,7 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 
 <div align="center">
 
-<a href="https://miguel290905.github.io/Hobbies/"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/entrar.svg" alt="Mis hobbies no se leen: se tocan. Entrar en mi página de hobbies" width="100%" /></a>
+<a href="https://miguel290905.github.io/Hobbies/"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/entrar.svg" alt="Mis hobbies: entrar en mi página de hobbies" width="100%" /></a>
 
 <br/><br/>
 
