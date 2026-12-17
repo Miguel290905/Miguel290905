@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-labelledby="t">
+<title id="t">Café: ¿Cuántas piezas tiene un café? Abrir en mi página de hobbies.</title>
+<defs>
+  <radialGradient id="g" cx="0.5" cy="0.32" r="0.6"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.32"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b" stop-opacity=".9"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#f59e0b" stop-opacity=".5"/></linearGradient>
+  <clipPath id="c"><rect width="240" height="280" rx="22"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif; }
+  .emo { font-family: 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif; }
+  .float { animation: float 3.6s ease-in-out 0.45s infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  .halo { transform-box: fill-box; transform-origin: center; animation: halo 3.6s ease-in-out 0.45s infinite; }
+  @keyframes halo { 0%,100% { opacity: .9; transform: scale(1); } 50% { opacity: .55; transform: scale(.85); } }
+  .go { animation: go 1.8s ease-in-out 0.20s infinite; }
+  @keyframes go { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  
+  .tw { animation: tw 4s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+</style>
+<g clip-path="url(#c)">
+  <rect width="240" height="280" fill="#05060c"/>
+  <circle cx="139.5" cy="54.5" r="0.96" fill="#fff" fill-opacity="0.41"/>
+<circle cx="51.5" cy="62.1" r="0.85" fill="#fff" fill-opacity="0.32"/>
+<circle cx="16.9" cy="54.1" r="1.56" fill="#fff" fill-opacity="0.70" class="tw" style="animation-delay:1.89s;animation-duration:3.32s"/>
+<circle cx="153.0" cy="113.1" r="0.72" fill="#fff" fill-opacity="0.36" class="tw" style="animation-delay:3.29s;animation-duration:4.20s"/>
+<circle cx="159.5" cy="247.1" r="0.69" fill="#fff" fill-opacity="0.40"/>
+<circle cx="160.5" cy="1.8" r="0.77" fill="#fff" fill-opacity="0.37" class="tw" style="animation-delay:2.82s;animation-duration:2.52s"/>
+<circle cx="135.5" cy="42.9" r="1.21" fill="#fff" fill-opacity="0.58" class="tw" style="animation-delay:0.60s;animation-duration:4.21s"/>
+<circle cx="174.8" cy="101.6" r="0.74" fill="#fff" fill-opacity="0.42"/>
+<circle cx="74.7" cy="243.6" r="0.84" fill="#fff" fill-opacity="0.25" class="tw" style="animation-delay:0.13s;animation-duration:3.36s"/>
+<circle cx="227.1" cy="245.2" r="0.56" fill="#fff" fill-opacity="0.50"/>
+<circle cx="194.2" cy="221.8" r="0.59" fill="#fff" fill-opacity="0.53"/>
+<circle cx="214.2" cy="125.0" r="0.57" fill="#fff" fill-opacity="0.58"/>
+<circle cx="81.0" cy="18.9" r="0.84" fill="#fff" fill-opacity="0.37" class="tw" style="animation-delay:1.11s;animation-duration:4.56s"/>
+<circle cx="21.8" cy="262.4" r="0.60" fill="#fff" fill-opacity="0.29"/>
+<circle cx="216.3" cy="89.4" r="1.49" fill="#fff" fill-opacity="0.91" class="tw" style="animation-delay:0.05s;animation-duration:4.08s"/>
+<circle cx="205.6" cy="128.5" r="0.90" fill="#fff" fill-opacity="0.33" class="tw" style="animation-delay:2.64s;animation-duration:3.88s"/>
+<circle cx="128.5" cy="93.6" r="0.64" fill="#fff" fill-opacity="0.49"/>
+<circle cx="96.2" cy="15.2" r="0.53" fill="#fff" fill-opacity="0.30" class="tw" style="animation-delay:1.37s;animation-duration:3.42s"/>
+<circle cx="107.4" cy="186.2" r="0.84" fill="#fff" fill-opacity="0.38"/>
+<circle cx="132.0" cy="35.7" r="0.66" fill="#fff" fill-opacity="0.49"/>
+<circle cx="57.8" cy="121.8" r="0.65" fill="#fff" fill-opacity="0.26" class="tw" style="animation-delay:3.97s;animation-duration:4.35s"/>
+<circle cx="105.3" cy="186.7" r="0.86" fill="#fff" fill-opacity="0.58"/>
+<circle cx="111.6" cy="275.4" r="0.53" fill="#fff" fill-opacity="0.39"/>
+<circle cx="65.8" cy="172.6" r="0.87" fill="#fff" fill-opacity="0.55" class="tw" style="animation-delay:2.77s;animation-duration:3.16s"/>
+<circle cx="153.2" cy="193.5" r="0.90" fill="#fff" fill-opacity="0.37"/>
+<circle cx="35.2" cy="199.8" r="0.63" fill="#fff" fill-opacity="0.33" class="tw" style="animation-delay:3.19s;animation-duration:2.74s"/>
+<circle cx="55.8" cy="53.8" r="0.86" fill="#fff" fill-opacity="0.46"/>
+<circle cx="216.1" cy="125.6" r="1.21" fill="#fff" fill-opacity="0.76" class="tw" style="animation-delay:2.86s;animation-duration:4.80s"/>
+<circle cx="122.7" cy="63.5" r="0.97" fill="#fff" fill-opacity="0.37"/>
+<circle cx="216.9" cy="161.5" r="0.56" fill="#fff" fill-opacity="0.29" class="tw" style="animation-delay:2.45s;animation-duration:4.28s"/>
+<circle cx="238.4" cy="168.7" r="0.70" fill="#fff" fill-opacity="0.30" class="tw" style="animation-delay:1.15s;animation-duration:3.83s"/>
+<circle cx="236.7" cy="83.2" r="0.86" fill="#fff" fill-opacity="0.39"/>
+<circle cx="36.3" cy="238.9" r="0.88" fill="#fff" fill-opacity="0.58"/>
+<circle cx="7.8" cy="85.4" r="0.73" fill="#fff" fill-opacity="0.32" class="tw" style="animation-delay:0.66s;animation-duration:3.60s"/>
+  <rect width="240" height="280" fill="url(#g)"/>
+</g>
+<rect x="1" y="1" width="238" height="278" rx="21" fill="none" stroke="url(#e)" stroke-width="1.5"/>
+<ellipse class="halo" cx="120" cy="104" rx="34" ry="8" fill="#f59e0b" fill-opacity=".35"/>
+<text class="emo float" x="120" y="88" font-size="56" text-anchor="middle">☕</text>
+<text x="120" y="148" font-size="23" font-weight="800" fill="#f1f3ff" text-anchor="middle" letter-spacing="-.3">Café</text>
+<text x="120" y="182" font-size="15.5" fill="#b4bad6" text-anchor="middle">¿Cuántas piezas</text>
+<text x="120" y="203" font-size="15.5" fill="#b4bad6" text-anchor="middle">tiene un café?</text>
+<g transform="translate(66 226)">
+  <rect width="108" height="34" rx="17" fill="#f59e0b" fill-opacity=".16" stroke="#f59e0b" stroke-opacity=".7"/>
+  <text x="44" y="22.5" font-size="14" font-weight="700" fill="#f1f3ff" text-anchor="middle">Abrir</text>
+  <g class="go"><path d="M70 17h16m-6-6 6 6-6 6" fill="none" stroke="#f1f3ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

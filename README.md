@@ -69,35 +69,15 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 
 <div align="center">
 
-### 🖥️ Hardware
+<a href="https://miguel290905.github.io/Hobbies/"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/entrar.svg" alt="Mis hobbies no se leen: se tocan. Entrar en mi página de hobbies" width="100%" /></a>
 
-<!--
-<img src="URL_DEL_GIF" alt="Hardware" width="250" />
--->
+<br/><br/>
 
-Me encanta el mundo de los PC. Ahora mismo estoy planeando mejorar mi equipo reutilizando casi todo lo que ya tengo.
-
-### ☕ Café
-
-<!--
-<img src="URL_DEL_GIF" alt="Café" width="250" />
--->
-
-Soy de los que se prepara el café en casa, con cafetera moka y molinillo. Mi día no arranca sin uno.
-
-### 🐧 Linux y servidores
-
-Me gusta trastear con Linux: instalar distribuciones en máquinas virtuales, levantar servicios con Docker y entender cómo funciona un servidor por dentro. Romper algo y arreglarlo es la mejor forma de aprender.
-
-### 🧠 Inteligencia artificial
-
-Me interesa cómo funciona la inteligencia artificial por dentro y cómo usarla para programar mejor: para aprender, revisar código y probar ideas más rápido, sin dejar de entender lo que hago.
-
-### 🐾 Animales
-
-Me gustan mucho los animales, y los hurones tienen un sitio especial: son curiosos, juguetones y no paran quietos.
-
-👉 **[Ver mi página de hobbies](https://miguel290905.github.io/Hobbies/)**
+<a href="https://miguel290905.github.io/Hobbies/#hardware"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/hardware.svg" alt="Hardware: está entero… por ahora" width="160" /></a>
+<a href="https://miguel290905.github.io/Hobbies/#cafe"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/cafe.svg" alt="Café: ¿cuántas piezas tiene un café?" width="160" /></a>
+<a href="https://miguel290905.github.io/Hobbies/#linux"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/linux.svg" alt="Linux: hay una terminal esperándote" width="160" /></a>
+<a href="https://miguel290905.github.io/Hobbies/#ia"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/ia.svg" alt="IA: pregúntale a la red qué toca ahora" width="160" /></a>
+<a href="https://miguel290905.github.io/Hobbies/#animales"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/animales.svg" alt="Animales: alguien quiere caricias" width="160" /></a>
 
 </div>
 

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-labelledby="t">
+<title id="t">Animales: Alguien quiere caricias. Abrir en mi página de hobbies.</title>
+<defs>
+  <radialGradient id="g" cx="0.5" cy="0.32" r="0.6"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.32"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".5"/></linearGradient>
+  <clipPath id="c"><rect width="240" height="280" rx="22"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif; }
+  .emo { font-family: 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif; }
+  .float { animation: float 3.6s ease-in-out 1.80s infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  .halo { transform-box: fill-box; transform-origin: center; animation: halo 3.6s ease-in-out 1.80s infinite; }
+  @keyframes halo { 0%,100% { opacity: .9; transform: scale(1); } 50% { opacity: .55; transform: scale(.85); } }
+  .go { animation: go 1.8s ease-in-out 0.80s infinite; }
+  @keyframes go { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  
+  .tw { animation: tw 4s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+</style>
+<g clip-path="url(#c)">
+  <rect width="240" height="280" fill="#05060c"/>
+  <circle cx="230.4" cy="244.1" r="0.61" fill="#fff" fill-opacity="0.37"/>
+<circle cx="193.6" cy="4.7" r="0.95" fill="#fff" fill-opacity="0.29"/>
+<circle cx="79.1" cy="180.7" r="0.79" fill="#fff" fill-opacity="0.39"/>
+<circle cx="149.1" cy="175.9" r="0.73" fill="#fff" fill-opacity="0.44" class="tw" style="animation-delay:0.72s;animation-duration:3.92s"/>
+<circle cx="24.1" cy="167.4" r="0.91" fill="#fff" fill-opacity="0.34"/>
+<circle cx="221.6" cy="98.0" r="0.60" fill="#fff" fill-opacity="0.54" class="tw" style="animation-delay:2.67s;animation-duration:4.51s"/>
+<circle cx="131.4" cy="177.2" r="1.00" fill="#fff" fill-opacity="0.31"/>
+<circle cx="9.6" cy="106.0" r="0.58" fill="#fff" fill-opacity="0.47" class="tw" style="animation-delay:0.62s;animation-duration:2.52s"/>
+<circle cx="195.2" cy="68.2" r="1.47" fill="#fff" fill-opacity="0.84" class="tw" style="animation-delay:2.52s;animation-duration:3.87s"/>
+<circle cx="128.3" cy="201.5" r="0.92" fill="#fff" fill-opacity="0.49"/>
+<circle cx="213.7" cy="235.1" r="0.76" fill="#fff" fill-opacity="0.51"/>
+<circle cx="6.7" cy="256.7" r="0.74" fill="#fff" fill-opacity="0.41" class="tw" style="animation-delay:2.31s;animation-duration:3.98s"/>
+<circle cx="195.1" cy="171.4" r="0.78" fill="#fff" fill-opacity="0.59"/>
+<circle cx="202.5" cy="3.2" r="0.61" fill="#fff" fill-opacity="0.31"/>
+<circle cx="42.7" cy="24.0" r="0.62" fill="#fff" fill-opacity="0.34"/>
+<circle cx="20.0" cy="56.0" r="1.40" fill="#fff" fill-opacity="0.64" class="tw" style="animation-delay:2.12s;animation-duration:3.09s"/>
+<circle cx="47.2" cy="136.6" r="1.63" fill="#fff" fill-opacity="0.78" class="tw" style="animation-delay:1.58s;animation-duration:3.87s"/>
+<circle cx="227.4" cy="138.4" r="0.61" fill="#fff" fill-opacity="0.38"/>
+<circle cx="147.1" cy="77.2" r="0.57" fill="#fff" fill-opacity="0.37"/>
+<circle cx="219.6" cy="128.6" r="1.44" fill="#fff" fill-opacity="0.72" class="tw" style="animation-delay:0.12s;animation-duration:3.37s"/>
+<circle cx="211.7" cy="10.5" r="0.58" fill="#fff" fill-opacity="0.53"/>
+<circle cx="164.3" cy="189.0" r="1.36" fill="#fff" fill-opacity="0.60" class="tw" style="animation-delay:3.20s;animation-duration:3.72s"/>
+<circle cx="88.4" cy="227.5" r="0.53" fill="#fff" fill-opacity="0.28"/>
+<circle cx="75.1" cy="123.4" r="0.99" fill="#fff" fill-opacity="0.48"/>
+<circle cx="148.4" cy="65.4" r="0.58" fill="#fff" fill-opacity="0.45" class="tw" style="animation-delay:3.72s;animation-duration:3.26s"/>
+<circle cx="214.6" cy="61.7" r="0.62" fill="#fff" fill-opacity="0.54"/>
+<circle cx="178.8" cy="161.0" r="0.62" fill="#fff" fill-opacity="0.26"/>
+<circle cx="30.7" cy="200.4" r="1.27" fill="#fff" fill-opacity="0.79" class="tw" style="animation-delay:0.73s;animation-duration:2.67s"/>
+<circle cx="215.0" cy="80.4" r="1.52" fill="#fff" fill-opacity="0.95" class="tw" style="animation-delay:2.18s;animation-duration:2.59s"/>
+<circle cx="100.2" cy="170.6" r="0.71" fill="#fff" fill-opacity="0.51"/>
+<circle cx="199.5" cy="266.1" r="0.99" fill="#fff" fill-opacity="0.29"/>
+<circle cx="162.1" cy="260.0" r="0.72" fill="#fff" fill-opacity="0.56"/>
+<circle cx="13.9" cy="126.4" r="0.83" fill="#fff" fill-opacity="0.54" class="tw" style="animation-delay:1.27s;animation-duration:4.75s"/>
+<circle cx="194.2" cy="219.3" r="0.98" fill="#fff" fill-opacity="0.55"/>
+  <rect width="240" height="280" fill="url(#g)"/>
+</g>
+<rect x="1" y="1" width="238" height="278" rx="21" fill="none" stroke="url(#e)" stroke-width="1.5"/>
+<ellipse class="halo" cx="120" cy="104" rx="34" ry="8" fill="#38bdf8" fill-opacity=".35"/>
+<text class="emo float" x="120" y="88" font-size="56" text-anchor="middle">🐾</text>
+<text x="120" y="148" font-size="23" font-weight="800" fill="#f1f3ff" text-anchor="middle" letter-spacing="-.3">Animales</text>
+<text x="120" y="182" font-size="15.5" fill="#b4bad6" text-anchor="middle">Alguien quiere</text>
+<text x="120" y="203" font-size="15.5" fill="#b4bad6" text-anchor="middle">caricias.</text>
+<g transform="translate(66 226)">
+  <rect width="108" height="34" rx="17" fill="#38bdf8" fill-opacity=".16" stroke="#38bdf8" stroke-opacity=".7"/>
+  <text x="44" y="22.5" font-size="14" font-weight="700" fill="#f1f3ff" text-anchor="middle">Abrir</text>
+  <g class="go"><path d="M70 17h16m-6-6 6 6-6 6" fill="none" stroke="#f1f3ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

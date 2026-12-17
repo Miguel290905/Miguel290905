@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-labelledby="t">
+<title id="t">Hardware: Está entero… por ahora. Abrir en mi página de hobbies.</title>
+<defs>
+  <radialGradient id="g" cx="0.5" cy="0.32" r="0.6"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.32"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".9"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".5"/></linearGradient>
+  <clipPath id="c"><rect width="240" height="280" rx="22"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif; }
+  .emo { font-family: 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif; }
+  .float { animation: float 3.6s ease-in-out 0.00s infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  .halo { transform-box: fill-box; transform-origin: center; animation: halo 3.6s ease-in-out 0.00s infinite; }
+  @keyframes halo { 0%,100% { opacity: .9; transform: scale(1); } 50% { opacity: .55; transform: scale(.85); } }
+  .go { animation: go 1.8s ease-in-out 0.00s infinite; }
+  @keyframes go { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  
+  .tw { animation: tw 4s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+</style>
+<g clip-path="url(#c)">
+  <rect width="240" height="280" fill="#05060c"/>
+  <circle cx="35.0" cy="127.4" r="0.85" fill="#fff" fill-opacity="0.51"/>
+<circle cx="192.0" cy="149.2" r="1.37" fill="#fff" fill-opacity="0.57" class="tw" style="animation-delay:3.73s;animation-duration:4.87s"/>
+<circle cx="80.5" cy="86.6" r="0.60" fill="#fff" fill-opacity="0.31" class="tw" style="animation-delay:1.39s;animation-duration:4.07s"/>
+<circle cx="231.2" cy="59.0" r="0.78" fill="#fff" fill-opacity="0.57"/>
+<circle cx="38.5" cy="181.6" r="0.50" fill="#fff" fill-opacity="0.39"/>
+<circle cx="135.9" cy="53.9" r="0.96" fill="#fff" fill-opacity="0.33"/>
+<circle cx="153.1" cy="252.7" r="0.78" fill="#fff" fill-opacity="0.59"/>
+<circle cx="172.2" cy="217.0" r="0.64" fill="#fff" fill-opacity="0.46"/>
+<circle cx="82.4" cy="239.2" r="0.74" fill="#fff" fill-opacity="0.52"/>
+<circle cx="213.7" cy="182.4" r="0.92" fill="#fff" fill-opacity="0.57"/>
+<circle cx="184.1" cy="143.8" r="0.79" fill="#fff" fill-opacity="0.30"/>
+<circle cx="206.7" cy="46.1" r="0.85" fill="#fff" fill-opacity="0.29" class="tw" style="animation-delay:2.38s;animation-duration:3.05s"/>
+<circle cx="74.4" cy="173.9" r="0.87" fill="#fff" fill-opacity="0.45"/>
+<circle cx="3.0" cy="31.9" r="0.76" fill="#fff" fill-opacity="0.50" class="tw" style="animation-delay:1.56s;animation-duration:4.84s"/>
+<circle cx="96.1" cy="199.7" r="0.83" fill="#fff" fill-opacity="0.42"/>
+<circle cx="168.2" cy="45.1" r="0.94" fill="#fff" fill-opacity="0.27" class="tw" style="animation-delay:1.00s;animation-duration:2.74s"/>
+<circle cx="33.6" cy="179.6" r="0.53" fill="#fff" fill-opacity="0.58"/>
+<circle cx="129.7" cy="132.8" r="0.73" fill="#fff" fill-opacity="0.32"/>
+<circle cx="60.3" cy="40.7" r="0.71" fill="#fff" fill-opacity="0.58"/>
+<circle cx="235.4" cy="112.2" r="0.86" fill="#fff" fill-opacity="0.32"/>
+<circle cx="93.7" cy="76.0" r="0.65" fill="#fff" fill-opacity="0.58"/>
+<circle cx="134.0" cy="65.0" r="1.15" fill="#fff" fill-opacity="0.67" class="tw" style="animation-delay:2.57s;animation-duration:4.07s"/>
+<circle cx="204.8" cy="229.9" r="0.84" fill="#fff" fill-opacity="0.41"/>
+<circle cx="44.2" cy="273.4" r="1.47" fill="#fff" fill-opacity="0.69" class="tw" style="animation-delay:3.20s;animation-duration:2.86s"/>
+<circle cx="213.8" cy="0.9" r="0.85" fill="#fff" fill-opacity="0.43" class="tw" style="animation-delay:1.53s;animation-duration:3.62s"/>
+<circle cx="51.0" cy="45.1" r="0.77" fill="#fff" fill-opacity="0.34"/>
+<circle cx="151.9" cy="38.1" r="0.79" fill="#fff" fill-opacity="0.29"/>
+<circle cx="207.2" cy="162.1" r="0.70" fill="#fff" fill-opacity="0.41"/>
+<circle cx="206.6" cy="24.5" r="1.36" fill="#fff" fill-opacity="0.56" class="tw" style="animation-delay:0.62s;animation-duration:2.77s"/>
+<circle cx="21.2" cy="175.1" r="1.44" fill="#fff" fill-opacity="0.94" class="tw" style="animation-delay:0.56s;animation-duration:4.40s"/>
+<circle cx="140.2" cy="47.7" r="0.87" fill="#fff" fill-opacity="0.38"/>
+<circle cx="25.0" cy="233.4" r="0.56" fill="#fff" fill-opacity="0.57"/>
+<circle cx="219.5" cy="78.8" r="0.89" fill="#fff" fill-opacity="0.37" class="tw" style="animation-delay:0.06s;animation-duration:3.77s"/>
+<circle cx="131.5" cy="35.0" r="0.53" fill="#fff" fill-opacity="0.42"/>
+  <rect width="240" height="280" fill="url(#g)"/>
+</g>
+<rect x="1" y="1" width="238" height="278" rx="21" fill="none" stroke="url(#e)" stroke-width="1.5"/>
+<ellipse class="halo" cx="120" cy="104" rx="34" ry="8" fill="#8b5cf6" fill-opacity=".35"/>
+<text class="emo float" x="120" y="88" font-size="56" text-anchor="middle">🖥️</text>
+<text x="120" y="148" font-size="23" font-weight="800" fill="#f1f3ff" text-anchor="middle" letter-spacing="-.3">Hardware</text>
+<text x="120" y="182" font-size="15.5" fill="#b4bad6" text-anchor="middle">Está entero…</text>
+<text x="120" y="203" font-size="15.5" fill="#b4bad6" text-anchor="middle">por ahora.</text>
+<g transform="translate(66 226)">
+  <rect width="108" height="34" rx="17" fill="#8b5cf6" fill-opacity=".16" stroke="#8b5cf6" stroke-opacity=".7"/>
+  <text x="44" y="22.5" font-size="14" font-weight="700" fill="#f1f3ff" text-anchor="middle">Abrir</text>
+  <g class="go"><path d="M70 17h16m-6-6 6 6-6 6" fill="none" stroke="#f1f3ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>
