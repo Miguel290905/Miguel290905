@@ -107,6 +107,10 @@ Me gustan mucho los animales, y los hurones tienen un sitio especial: son curios
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/github-stats.svg" alt="Estadísticas de GitHub de Miguel290905: contribuciones, rachas, commits por hora y lenguajes" width="100%" />
+
+<br/><br/>
+
 <img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/profile-3d-contrib/profile-green-animate.svg" alt="Contribuciones de Miguel290905 en 3D" width="100%" />
 
 </div>
