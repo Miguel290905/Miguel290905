@@ -95,7 +95,7 @@ Me interesa cómo funciona la inteligencia artificial por dentro y cómo usarla 
 
 ### 🐾 Animales
 
-Me gustan mucho los animales. Los gatos tienen un sitio especial, como el de la corbata que verás más abajo.
+Me gustan mucho los animales, y los hurones tienen un sitio especial: son curiosos, juguetones y no paran quietos.
 
 👉 **[Ver mi página de hobbies](https://miguel290905.github.io/Hobbies/)**
 
