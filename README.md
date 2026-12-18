@@ -77,7 +77,6 @@ Soy estudiante de 2.º de DAM en el IES Francisco Rodríguez Marín, orientando 
 <a href="https://miguel290905.github.io/Hobbies/#cafe"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/cafe.svg" alt="Café: ¿cuántas piezas tiene un café?" width="160" /></a>
 <a href="https://miguel290905.github.io/Hobbies/#linux"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/linux.svg" alt="Linux: hay una terminal esperándote" width="160" /></a>
 <a href="https://miguel290905.github.io/Hobbies/#ia"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/ia.svg" alt="IA: pregúntale a la red qué toca ahora" width="160" /></a>
-<a href="https://miguel290905.github.io/Hobbies/#animales"><img src="https://raw.githubusercontent.com/Miguel290905/Miguel290905/main/assets/hobbies/animales.svg" alt="Animales: alguien quiere caricias" width="160" /></a>
 
 </div>
 
