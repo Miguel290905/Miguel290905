@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d">
 <title id="t">Estadísticas de GitHub de Miguel Ángel González Ortega</title>
-<desc id="d">96 contribuciones desde 21 sept 2026. Racha actual: 3 días. Racha más larga: 3 días. 52 commits en repositorios públicos.</desc>
+<desc id="d">96 contribuciones desde 21 sept 2026. Racha actual: 0 días. Racha más larga: 3 días. 52 commits en repositorios públicos.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#1b1640"/><stop offset="0.45" stop-color="#0f1426"/><stop offset="1" stop-color="#0d2236"/>
@@ -51,14 +51,13 @@
 <g class="in" style="animation-delay:.15s">
   <rect x="360" y="96" width="480" height="190" rx="18" fill="url(#hl)" stroke="#a78bfa" stroke-opacity="0.35"/>
   <circle cx="472" cy="191" r="58" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="12"/>
-  <circle class="ring" cx="472" cy="191" r="58" fill="none" stroke="url(#ring)" stroke-width="12" stroke-linecap="round"
-    stroke-dasharray="364.42 364.42" transform="rotate(-90 472 191)"/>
-  <circle cx="472.0" cy="133.0" r="4" fill="#ffffff"/>
-  <text x="472" y="203" class="big num" font-size="40" text-anchor="middle">3</text>
+  
+  
+  <text x="472" y="203" class="big num" font-size="40" text-anchor="middle">0</text>
   <text x="472" y="226" class="muted" font-size="12" text-anchor="middle">días</text>
   <text x="574" y="174" class="h" font-size="20">Racha actual</text>
-  <text x="574" y="200" class="accent" font-size="13" font-weight="600">16 dic – 18 dic</text>
-  <text x="574" y="228" class="muted" font-size="13">Igual a mi racha más larga</text>
+  <text x="574" y="200" class="accent" font-size="13" font-weight="600">Sin racha ahora mismo</text>
+  <text x="574" y="228" class="muted" font-size="13">Hoy es buen día para empezar otra</text>
 </g>
 
 <g class="in" style="animation-delay:.25s">
